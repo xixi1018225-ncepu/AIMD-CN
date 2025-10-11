@@ -4,7 +4,7 @@ This repository provides the official implementation of the decoy allocation met
 
 Pipeline
 -
-![image]([https://github.com/user-attachments/assets/b774427c-666f-410a-aac9-530b8c4ffc44)](https://github.com/xixi1018225-ncepu/AIMD-CN/edit/main/TGN_.pdf).
+![image](https://github.com/user-attachments/assets/19830217-39c9-48bb-a822-939e0d51ed60).
 
 
 
